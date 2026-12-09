@@ -20,7 +20,7 @@ data class Settings(
     /** 自动联网城市：发消息前抓这个城市的天气。 */
     val city: String = "北京",
     /** 自更新用的 GitHub 仓库 owner/repo。 */
-    val repo: String = "dong/Android_re",
+    val repo: String = "yud25007/Android_re",
     /** 每条消息自动联网抓实时上下文。 */
     val autoNet: Boolean = true,
 )

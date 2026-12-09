@@ -13,7 +13,7 @@ android {
         applicationId = "com.agent.mobile"
         minSdk = 26
         targetSdk = 34
-        versionCode = 2
+        versionCode = 3
         versionName = "1.$versionCode"
         vectorDrawables.useSupportLibrary = true
     }

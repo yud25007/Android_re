@@ -253,7 +253,11 @@ fun SettingsDialog(
 @Composable
 private fun UpdateSection(repo: String) {
     val vm: UpdateViewModel = viewModel()
-    LaunchedEffect(repo) { vm.setRepo(repo) }
+    // repo 变化后重新检查；repo 为空表示还没配，跳过自动检查
+    LaunchedEffect(repo) {
+        if (repo.isBlank()) vm.setRepo(repo)
+        else { vm.setRepo(repo); vm.check() }
+    }
     val state by vm.state.collectAsState()
     val info = state.info
 
